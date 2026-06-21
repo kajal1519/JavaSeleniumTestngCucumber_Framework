@@ -1,0 +1,10 @@
+target/
+test-output/
+screenshots/
+reports/
+.idea/
+.settings/
+.classpath
+.project
+*.log
+*.iml
